@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m @wallicestene<br>- 👀 I’m interested in Frontend/Full-stack development.<br>- 🌱 I’m currently learning Python , AI & ML.<br>- 💞️ I’m looking to collaborate with software developers across all level.<br>- 📫 How to reach me +2547 92817428/+2547 94848717 Portfolio: https://wallicestene-portfolio.netlify.app/ Email: wallicestenewaweru@gmail.com or wallicestenewakaba@gmail.com
+👋 Hi, I’m @wallicestene<br>- 👀 I’m interested in Frontend/Full-stack development.<br>- 🌱 I’m currently learning Python , AI & ML.<br>- 💞️ I’m looking to collaborate with software developers across all level.<br>- 📫 How to reach me +2547 92817428/+2547 94848717 <br> Portfolio: https://wallicestene-portfolio.netlify.app/ Email: wallicestenewaweru@gmail.com or wallicestenewakaba@gmail.com
 
 
 ## 🌐 Socials:
